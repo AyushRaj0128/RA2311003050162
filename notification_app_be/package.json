@@ -1,0 +1,14 @@
+{
+  "name": "notification_app_be",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "stage1": "node src/priorityInbox.js",
+    "stage1:sample": "node src/priorityInbox.js --sample"
+  },
+  "dependencies": {
+    "@campus/logging-middleware": "file:../logging_middleware"
+  }
+}
+
